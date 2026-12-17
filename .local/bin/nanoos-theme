@@ -1,0 +1,22 @@
+#!/usr/bin/python3
+import json
+from pathlib import Path
+import re
+import subprocess
+
+home = Path.home()
+scheme = home / ".local/state/caelestia/scheme.json"
+lua = home / ".config/hypr/scheme/current.lua"
+original = json.loads(scheme.read_text())["name"] == "dynamic"
+args = ["-n", "catppuccin", "-f", "mocha", "-v", "tonalspot"] if original else ["-n", "dynamic", "-v", "fidelity"]
+subprocess.run(["caelestia", "scheme", "set", "--notify", "-m", "dark", *args], check=True)
+
+# The packaged CLI writes current.conf, while this Hyprland setup reads Lua.
+palette = json.loads(scheme.read_text())["colours"]
+def replace(match):
+    colour = palette.get(match[2], "")
+    return match[1] + colour if re.fullmatch("[0-9a-fA-F]{6}", colour) else match[0]
+
+updated = re.sub(r'^(\s*(\w+) = ")[0-9a-fA-F]{6}', replace, lua.read_text(), flags=re.M)
+lua.write_text(updated)
+subprocess.run(["hyprctl", "reload"], check=True)

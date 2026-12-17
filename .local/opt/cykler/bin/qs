@@ -1,0 +1,13 @@
+#!/usr/bin/bash
+set -eu
+root="$HOME/.local/opt/cykler"
+case " $* " in
+  *" -c caelestia "*|*" --config caelestia "*|*"quickshell/caelestia/"*) ;;
+  *) exec /usr/bin/qs "$@" ;;
+esac
+# Avoid concurrent rendering during monitor teardown in Caelestia.
+export QSG_RENDER_LOOP=basic
+export QML_IMPORT_PATH="$root/lib/qt6/qml:$root/runtime/lib/qt6/qml${QML_IMPORT_PATH:+:$QML_IMPORT_PATH}"
+export CAELESTIA_LIB_DIR="$root/lib/caelestia"
+export PATH="$root/bin:/usr/bin:$PATH"
+exec "$root/runtime/bin/quickshell" "$@"

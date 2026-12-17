@@ -1,0 +1,13 @@
+#!/usr/bin/bash
+umask 077
+dir="$HOME/.local/state/hypr-startup"
+mkdir -p "$dir"
+mv -f "$dir/latest.log" "$dir/previous.log" 2>/dev/null || :
+exec >"$dir/latest.log" 2>&1
+date -Is
+hyprctl monitors
+hyprctl configerrors
+"$HOME/.local/opt/cykler/bin/qs" -c caelestia -n
+status=$?
+echo "Caelestia exited with status $status at $(date -Is)"
+exit "$status"

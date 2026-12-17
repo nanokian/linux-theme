@@ -1,0 +1,16 @@
+#!/usr/bin/python
+# Merge local palettes (Lyne Mono from caioax/lyne-dots .data/themes/mono.json)
+# with the installed Caelestia schemes for the Settings picker.
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from caelestia import main
+from caelestia.utils import scheme
+
+with TemporaryDirectory() as tmp:
+    for folder in (scheme.scheme_data_dir, Path.home()/".config/caelestia/schemes"):
+        for entry in folder.iterdir():
+            link = Path(tmp)/entry.name
+            if entry.is_dir() and not link.exists():
+                link.symlink_to(entry)
+    scheme.scheme_data_dir = Path(tmp)
+    raise SystemExit(main())
