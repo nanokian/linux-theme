@@ -1,0 +1,205 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": true
+        }
+    },
+    "background": {
+        "desktopWidgets": {
+            "enabled": true,
+            "entries": [
+                {
+                    "col": 2,
+                    "enabled": true,
+                    "h": 0,
+                    "id": "github",
+                    "photoInterval": 0,
+                    "photos": [
+                    ],
+                    "right": true,
+                    "row": 2,
+                    "style": "",
+                    "type": "overview",
+                    "w": 0
+                },
+                {
+                    "col": 2,
+                    "enabled": true,
+                    "h": 0,
+                    "id": "media",
+                    "photoInterval": 0,
+                    "photos": [
+                    ],
+                    "right": true,
+                    "row": 6,
+                    "style": "",
+                    "type": "cover",
+                    "w": 0
+                },
+                {
+                    "col": 10,
+                    "enabled": true,
+                    "h": 0,
+                    "id": "todo",
+                    "photoInterval": 0,
+                    "photos": [
+                    ],
+                    "right": true,
+                    "row": 2,
+                    "style": "",
+                    "type": "upcoming",
+                    "w": 0
+                },
+                {
+                    "col": 2,
+                    "enabled": true,
+                    "h": 0,
+                    "id": "day",
+                    "photoInterval": 0,
+                    "photos": [
+                    ],
+                    "right": true,
+                    "row": 15,
+                    "style": "",
+                    "type": "timeline",
+                    "w": 0
+                }
+            ],
+            "githubUser": "nanokian"
+        },
+        "wallpaperEnabled": true
+    },
+    "dashboard": {
+        "analogueClock": false,
+        "showClockSeconds": true
+    },
+    "general": {
+        "apps": {
+            "browser": [
+                "/usr/bin/google-chrome-stable"
+            ]
+        },
+        "battery": {
+            "powerManagement": {
+                "enabled": true
+            }
+        },
+        "screenTime": {
+            "enabled": true
+        }
+    },
+    "launcher": {
+        "aiApiKey": "",
+        "aiModel": "",
+        "aiProvider": "ollama",
+        "enableAiSearch": true
+    },
+    "plugins": {
+        "lights": {
+            "enabled": false
+        },
+        "snow": {
+            "amount": 370,
+            "enabled": false,
+            "ground": false,
+            "inFront": true,
+            "settle": true,
+            "smooth": true,
+            "speed": 2.2
+        }
+    },
+    "services": {
+        "clockFormat": "TwentyFourHour",
+        "dataUnits": "Decimal",
+        "weatherLocation": "35.6892,51.3890",
+        "weatherUnits": "Celsius"
+    },
+    "sidebar": {
+        "aiChat": true
+    },
+    "utilities": {
+        "bottomText": {
+            "enabled": false
+        },
+        "cards": {
+            "phoneShare": true
+        },
+        "quickToggles": [
+            {
+                "enabled": true,
+                "id": "wifi",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "bluetooth",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "mic",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "timer",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "settings",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "lock",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "gameMode",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "keepAwake",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "wallpaperPlaying",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "dnd",
+                "span": 1
+            },
+            {
+                "enabled": false,
+                "id": "nightLight",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "darkMode",
+                "span": 1
+            },
+            {
+                "enabled": false,
+                "id": "vpn",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "webcam",
+                "span": 1
+            },
+            {
+                "enabled": true,
+                "id": "nanoTheme",
+                "span": 1
+            }
+        ]
+    }
+}
