@@ -1,0 +1,17 @@
+[
+  {
+    "name": "eDP-1",
+    "disabled": true
+  },
+  {
+    "name": "HDMI-A-1",
+    "disabled": false,
+    "mirror": "",
+    "resolution": "2560x1440",
+    "refreshRate": 74.97,
+    "scale": 1,
+    "transform": 0,
+    "x": 0,
+    "y": 0
+  }
+]
